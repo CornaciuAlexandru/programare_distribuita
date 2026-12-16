@@ -13,11 +13,11 @@ while True:
     alegere = input("Alege o optiune: ")
 
     if alegere == "1":
-        runpy.run_path("ReverseWords.py")
+        runpy.run_path("ReverseWords.py", run_name="__main__")
     elif alegere == "2":
-        runpy.run_path("IsPalindrome.py")
+        runpy.run_path("IsPalindrome.py", run_name="__main__")
     elif alegere == "3":
-        runpy.run_path("RunLengthEncoding.py")
+        runpy.run_path("RunLengthEncoding.py", run_name="__main__")
     elif alegere == "0":
         print("La revedere!")
         break

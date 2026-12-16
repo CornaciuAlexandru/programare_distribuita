@@ -13,11 +13,11 @@ while True:
     alegere = input("Alege o optiune: ")
 
     if alegere == "1":
-        runpy.run_path("WordFrequency.py")
+        runpy.run_path("WordFrequency.py", run_name="__main__")
     elif alegere == "2":
-        runpy.run_path("UniquePairSum.py")
+        runpy.run_path("UniquePairSum.py", run_name="__main__")
     elif alegere == "3":
-        runpy.run_path("InvertedIndex.py")
+        runpy.run_path("InvertedIndex.py", run_name="__main__")
     elif alegere == "0":
         print("La revedere!")
         break

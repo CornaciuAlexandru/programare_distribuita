@@ -16,12 +16,40 @@ def run_length_encoding(text):
     return rezultat
 
 
-print("=== Run-Length Encoding ===")
+def ruleaza():
+    print("=== Run-Length Encoding ===")
 
-while True:
-    text = input("Introdu un text: ")
-    if text != "":
-        break
-    print("Textul nu poate fi gol. Incearca din nou.")
+    while True:
+        text = input("Introdu un text: ")
+        if text != "":
+            break
+        print("Textul nu poate fi gol. Incearca din nou.")
 
-print(run_length_encoding(text))
+    print(run_length_encoding(text))
+
+
+def vrea_sa_continue(mesaj):
+    while True:
+        raspuns = input(mesaj).strip().lower()
+
+        if raspuns in ("da", "d", "yes", "y"):
+            return True
+        if raspuns in ("nu", "n", "no"):
+            return False
+
+        print("Răspuns invalid! Scrieți \"da\" sau \"nu\".")
+
+
+def main():
+    while True:
+        ruleaza()
+        print()
+
+        if not vrea_sa_continue("Doriți să continuați? (da/nu): "):
+            print("La revedere!")
+            break
+        print()
+
+
+if __name__ == "__main__":
+    main()
