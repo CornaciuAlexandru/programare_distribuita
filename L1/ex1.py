@@ -1,0 +1,6 @@
+print("=" * 30)
+print("Carte: Ion", "An: 1920", sep=" | ")
+print("Carte: Morometii", "An: 1955", sep=" | ")
+print("=" * 30)
+print("Status: Gata", end=" ")
+print("[OK]")
