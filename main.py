@@ -84,9 +84,4 @@ def main():
             ruleaza_algoritm(laborator, algoritm + ".py")
 
 
-if __name__ == "__main__":
-    try:
-        main()
-    except (KeyboardInterrupt, EOFError):
-        print()
-        print("La revedere!")
+main()

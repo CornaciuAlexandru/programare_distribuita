@@ -1,10 +1,3 @@
-"""
-Scrie o funcție reverse_words care primește o propoziție (un șir de caractere)
-și returnează o propoziție nouă în care ordinea cuvintelor este inversată,
-dar ordinea literelor în fiecare cuvânt rămâne aceeași.
-Elimină spațiile suplimentare din propoziție dacă există.
-Ex: sentence = "soricel un cu joaca se pisica", OUTPUT: "pisica se joaca cu un soricel"
-"""
 
 
 def reverse_words(sentence):
